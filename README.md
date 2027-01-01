@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,100:30d158&text=Hakim&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=AI%20Automation%20Engineer%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Hakim banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,100:30d158&text=Hakim&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Applied%20AI%20Engineer%20%C2%B7%20&descSize=18&descAlignY=58&animation=fadeIn" alt="Hakim banner" width="100%" />
 
 <a href="https://github.com/amhakimouse">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=30D158&center=true&vCenter=true&width=620&lines=LLM+apps+%26+RAG+pipelines;AI+agents+%26+automation+workflows;ML+systems+shipped+with+Docker;Full-stack+products+from+idea+to+prod" alt="Typing animation" />
